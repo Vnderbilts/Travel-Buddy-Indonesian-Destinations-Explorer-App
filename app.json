@@ -1,0 +1,36 @@
+{
+  "expo": {
+    "sdkVersion": "54.0.0",
+    "name": "Travel Buddy",
+    "slug": "travel-buddy",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#00b894"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.travelbuddy.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#00b894"
+      },
+      "package": "com.travelbuddy.app"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "updates": {
+      "enabled": false
+    },
+    "plugins": [
+      "expo-font"
+    ]
+  }
+}
